@@ -2,7 +2,7 @@ Parse and format [LCOV](https://github.com/linux-test-project/lcov) coverage rep
 in [C#](https://learn.microsoft.com/en-us/dotnet/csharp).
 	
 ## Quick start
-Install the latest version of **LCOV Reports for .NET** with [NuGet](https://www.nuget.org) package manager:
+Install the latest version of **LCOV Reports for .NET** with the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools) tool:
 
 ```shell
 dotnet add <project> package Belin.Lcov
