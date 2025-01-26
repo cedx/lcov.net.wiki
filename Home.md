@@ -5,7 +5,8 @@ in [C#](https://learn.microsoft.com/en-us/dotnet/csharp).
 Install the latest version of **LCOV Reports for .NET** with [NuGet](https://www.nuget.org) package manager:
 
 ```shell
-dotnet add <project> package Belin.Lcov
+# At the root of your project folder...
+dotnet add package Belin.Lcov
 ```
 
 For detailed instructions, see the [installation guide](Installation).
