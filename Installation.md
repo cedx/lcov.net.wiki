@@ -1,6 +1,6 @@
 ## Requirements
-Before installing **LCOV Reports for .NET**, you need to make sure you have the [.NET SDK](https://dotnet.microsoft.com)
-and [NuGet](https://www.nuget.org), the .NET package manager, up and running.
+Before installing **LCOV Reports for .NET**, you need to make sure you have the [.NET SDK](https://learn.microsoft.com/en-us/dotnet/core/sdk)
+and the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools) tool up and running.
 		
 You can verify if you're already good to go with the following command:
 
@@ -9,7 +9,7 @@ dotnet --version
 # 9.0.102
 ```
 
-## Installing with npm package manager
+## Installing with NuGet package manager
 
 ### 1. Install it
 From a command prompt, run:
@@ -21,6 +21,6 @@ dotnet add <project> package Belin.Lcov
 ### 2. Import it
 Now in your [C#](https://learn.microsoft.com/en-us/dotnet/csharp) code, you can use:
 
-```js
+```cs
 using Belin.Lcov;
 ```
