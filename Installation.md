@@ -15,7 +15,8 @@ dotnet --version
 From a command prompt, run:
 
 ```shell
-dotnet add <project> package Belin.Lcov
+# At the root of your project folder...
+dotnet add package Belin.Lcov
 ```
 
 ### 2. Import it
