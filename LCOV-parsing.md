@@ -15,8 +15,8 @@ try {
     WriteIndented = true
   }));
 }
-catch (FormatException error) {
-  Console.WriteLine(error.Message);
+catch (FormatException e) {
+  Console.WriteLine(e.Message);
 }
 ```
 
