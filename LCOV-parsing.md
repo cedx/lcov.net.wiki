@@ -21,7 +21,8 @@ catch (FormatException error) {
 ```
 
 > [!NOTE]
-> A `FormatException` is thrown if any error occurred while parsing the coverage report.
+> A `FormatException` is thrown if any error occurred while parsing the coverage report.  
+> You can also use the convenient `Report.TryParse()` method to avoid the exception handling.
 
 Converting the `Report` instance to [JSON](https://www.json.org) format will return a map like this:
 
