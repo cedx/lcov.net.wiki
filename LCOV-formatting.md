@@ -16,7 +16,7 @@ var sourceFile = new SourceFile("/home/cedx/lcov.cs/fixture.cs") {
 };
 
 var report = new Report("Example", [sourceFile]);
-Console.Error.WriteLine(report);
+Console.WriteLine(report);
 ```
 
 The `Report.toString()` method will return a [LCOV](https://github.com/linux-test-project/lcov) report formatted like this:
