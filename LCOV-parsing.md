@@ -16,7 +16,7 @@ try {
   }));
 }
 catch (FormatException e) {
-  Console.WriteLine(e.Message);
+  Console.Error.WriteLine(e.Message);
 }
 ```
 
