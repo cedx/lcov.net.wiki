@@ -31,7 +31,7 @@ Converting the `Report` instance to [JSON](https://www.json.org) format will ret
   "testName": "Example",
   "sourceFiles": [
     {
-      "path": "/home/cedx/lcov.cs/fixture.cs",
+      "path": "/home/cedx/lcov.net/fixture.cs",
       "branches": {
         "found": 0,
         "hit": 0,
