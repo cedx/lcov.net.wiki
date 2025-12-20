@@ -39,7 +39,7 @@ Write-Output (ConvertTo-Json $report -Depth 5)
 
 > [!NOTE]
 > A non-terminating error is triggered if any error occurred while parsing the coverage report.  
-> TODO
+> The cmdlet supports the [`-ErrorAction` common parameter](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_commonparameters#-erroraction).
 
 ## Output
 Converting the `Report` instance to [JSON](https://www.json.org) format will return a structure like this:
