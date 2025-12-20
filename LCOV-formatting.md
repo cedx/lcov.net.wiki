@@ -25,7 +25,7 @@ Console.WriteLine(report);
 > for detailed information on the available classes.
 
 ## PowerShell
-Each cmdlet provided by this module  has a dedicated ToString() method returning the corresponding data formatted as [LCOV](https://github.com/linux-test-project/lcov) string. All you have to do is to create the adequate structure using these different classes, and to export the final result:
+Each `New-Lcov...` cmdlet provided by this module returns an object having a dedicated `ToString()` method returning the corresponding data formatted as [LCOV](https://github.com/linux-test-project/lcov) string. All you have to do is to create the adequate structure using these different cmdlets, and to export the final result:
 
 ```pwsh
 Import-Module Lcov
