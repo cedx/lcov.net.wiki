@@ -25,8 +25,19 @@ catch (FormatException e) {
 > A `FormatException` is thrown if any error occurred while parsing the coverage report.  
 > You can also use the convenient `Report.TryParse()` method to avoid the exception handling.
 
+## PowerShell
+TODO
+
+```pwsh
+Import-Module Lcov
+
+$report = ConvertFrom-LcovInfo "/path/to/lcov.info"
+Write-Output "The coverage report contains $($report.SourceFiles.Count) source files:"
+Write-Output (ConvertTo-Json $report -Depth 5)
+```
+
 ## Output
-Converting the `Report` instance to [JSON](https://www.json.org) format will return a map like this:
+Converting the `Report` instance to [JSON](https://www.json.org) format will return a structure like this:
 
 ```json
 {
