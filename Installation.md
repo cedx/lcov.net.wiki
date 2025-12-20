@@ -1,21 +1,23 @@
 ## Requirements
 Before installing **LCOV Reports for .NET**, you need to make sure you have the [.NET SDK](https://learn.microsoft.com/en-us/dotnet/core/sdk)
-and the [.NET CLI](https://learn.microsoft.com/en-us/dotnet/core/tools) tool up and running.
+and/or [PowerShell](https://learn.microsoft.com/en-us/powershell) up and running.
 		
-You can verify if you're already good to go with the following command:
+You can verify if you're already good to go with the following commands:
 
 ```shell
+# .NET
 dotnet --version
-# 9.0.102
+
+# PowerShell
+pwsh --version
 ```
 
-## Installing with NuGet package manager
+## Installing the .NET library with NuGet package manager
 
 ### 1. Install it
 From a command prompt, run:
 
 ```shell
-# At the root of your project folder...
 dotnet add package Belin.Lcov
 ```
 
@@ -24,4 +26,20 @@ Now in your [C#](https://learn.microsoft.com/en-us/dotnet/csharp) code, you can 
 
 ```cs
 using Belin.Lcov;
+```
+
+## Installing the PowerShell module with PSResourceGet package manager
+
+### 1. Install it
+From a command prompt, run:
+
+```powershell
+Install-PSResource -Name Lcov -Repository PSGallery
+```
+
+### 2. Import it
+Now in your [PowerShell](https://learn.microsoft.com/en-us/powershell) code, you can use:
+
+```powershell
+Import-Module -Name Lcov
 ```
