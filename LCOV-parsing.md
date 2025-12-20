@@ -37,6 +37,10 @@ Write-Output "The coverage report contains $($report.SourceFiles.Count) source f
 Write-Output (ConvertTo-Json $report -Depth 5)
 ```
 
+> [!NOTE]
+> A non-terminating error is triggered if any error occurred while parsing the coverage report.  
+> TODO
+
 ## Output
 Converting the `Report` instance to [JSON](https://www.json.org) format will return a structure like this:
 
