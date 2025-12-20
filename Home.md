@@ -1,12 +1,15 @@
 Parse and format [LCOV](https://github.com/linux-test-project/lcov) coverage reports,
-in [C#](https://learn.microsoft.com/en-us/dotnet/csharp).
+in [C#](https://learn.microsoft.com/en-us/dotnet/csharp) and [PowerShell](https://learn.microsoft.com/en-us/powershell).
 	
 ## Quick start
-Install the latest version of **LCOV Reports for .NET** with [NuGet](https://www.nuget.org) package manager:
+Install the latest version of **LCOV Reports for .NET** with your package manager:
 
 ```shell
-# At the root of your project folder...
+# .NET with NuGet
 dotnet add package Belin.Lcov
+
+# PowerShell with PSResourceGet
+Install-PSResource Lcov
 ```
 
 For detailed instructions, see the [installation guide](Installation).
