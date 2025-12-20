@@ -20,6 +20,11 @@ var report = new Report("Example", [sourceFile]);
 Console.WriteLine(report);
 ```
 
+> [!TIP]
+> See the [source code](https://github.com/cedx/lcov.net/tree/main/src/Lcov) of this library
+> for detailed information on the available classes.
+
+## Output
 The `Report.ToString()` method will return a [LCOV](https://github.com/linux-test-project/lcov) report formatted like this:
 
 ```lcov
@@ -33,7 +38,3 @@ LF:2
 LH:2
 end_of_record
 ```
-
-> [!TIP]
-> See the [source code](https://github.com/cedx/lcov.net/tree/main/src/Lcov) of this library
-> for detailed information on the available classes.
