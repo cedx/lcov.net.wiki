@@ -26,7 +26,8 @@ catch (FormatException e) {
 > You can also use the convenient `Report.TryParse()` method to avoid the exception handling.
 
 ## PowerShell
-TODO
+The `ConvertFrom-LcovInfo` cmdlet parses a [LCOV](https://github.com/linux-test-project/lcov) info file,
+and creates a `Report` instance giving detailed information about this coverage report:
 
 ```pwsh
 Import-Module Lcov
