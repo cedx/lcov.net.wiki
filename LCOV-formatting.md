@@ -34,5 +34,5 @@ end_of_record
 ```
 
 > [!TIP]
-> See the [source code](https://github.com/cedx/lcov.net/tree/main/src) of this library
+> See the [source code](https://github.com/cedx/lcov.net/tree/main/src/Lcov) of this library
 > for detailed information on the available classes.
